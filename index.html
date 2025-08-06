@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EVOS Menyu</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <nav>
+        <div class="logo"><a href="#">EVOS</a></div>
+        <ul class="nav-links">
+            <li><a href="#menu">Menyu</a></li>
+            <li><a href="#lunchboxes">Lanch boks</a></li>
+            <li><a href="#about">Asosiy</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- NAVBAR dan keyin joylashadigan CAROUSEL -->
+    <section class="carousel">
+        <div class="carousel-container">
+            <img src="./11rasm.png" alt="Banner 1" class="carousel-slide" />
+            <img src="./12rasm.png" alt="Banner 2" class="carousel-slide" />
+            <img src="./13rasm.png" alt="Banner 3" class="carousel-slide" />
+        </div>
+    </section>
+
+
+
+
+
+
+    <main>
+        <!-- Cards section -->
+        <section id="lunchboxes" class="cards">
+            <div class="card">
+                <img src="rasm1.png" alt="Mol go'shti sub" />
+                <h3>Mol go'shti sub</h3>
+                <p>Shirali qovurilgan mol go'shti, yangi qizil piyoz halqalari, uzun mayin bulochkada tutunli barbekyu
+                    sousi</p>
+                <a href="#" class="btn2 card-link" data-id="1">24 000 ming</a>
+            </div>
+
+            <div class="card">
+                <img src="rasm2.png" alt="Katta tovuq shawarma" />
+                <h3>Katta tovuq shawarma</h3>
+                <p>Qovurilgan tovuq go'shti, bodring, pomidor, chiplar, kunjut urug'lari va sharqona pomidor sousi</p>
+                <a href="#" class="btn2 card-link" data-id="2">32 000 ming</a>
+            </div>
+
+            <div class="card">
+                <img src="rasm3.png" alt="Achchiq lavash" />
+                <h3>Tovuqli katta achchiq lavash</h3>
+                <p>Achchiq panjara qilingan tovuq, pomidor, chiplar, cheddar, achchiq sous va piyoz</p>
+                <a href="#" class="btn2 card-link" data-id="3">35 000 ming</a>
+            </div>
+            <div class="card">
+                <img src="rasm4.png" alt="Achchiq lavash" />
+                <h3>Tovuqli katta achchiq lavash</h3>
+                <p>Achchiq panjara qilingan tovuq, pomidor, chiplar, cheddar, achchiq sous va piyoz</p>
+                <a href="#" class="btn2 card-link" data-id="3">35 000 ming</a>
+            </div>
+            <div class="card">
+                <img src="rasm5.png" alt="Achchiq lavash" />
+                <h3>Tovuqli katta achchiq lavash</h3>
+                <p>Achchiq panjara qilingan tovuq, pomidor, chiplar, cheddar, achchiq sous va piyoz</p>
+                <a href="#" class="btn2 card-link" data-id="3">35 000 ming</a>
+            </div>
+            <div class="card">
+                <img src="rasm6.png" alt="Achchiq lavash" />
+                <h3>Tovuqli katta achchiq lavash</h3>
+                <p>Achchiq panjara qilingan tovuq, pomidor, chiplar, cheddar, achchiq sous va piyoz</p>
+                <a href="#" class="btn2 card-link" data-id="3">35 000 ming</a>
+            </div>
+            <div class="card">
+                <img src="rasm7.png" alt="Achchiq lavash" />
+                <h3>Tovuqli katta achchiq lavash</h3>
+                <p>Achchiq panjara qilingan tovuq, pomidor, chiplar, cheddar, achchiq sous va piyoz</p>
+                <a href="#" class="btn2 card-link" data-id="3">35 000 ming</a>
+            </div>
+            <div class="card">
+                <img src="rasm8.png" alt="Achchiq lavash" />
+                <h3>Tovuqli katta achchiq lavash</h3>
+                <p>Achchiq panjara qilingan tovuq, pomidor, chiplar, cheddar, achchiq sous va piyoz</p>
+                <a href="#" class="btn2 card-link" data-id="3">35 000 ming</a>
+            </div>
+            <div class="card">
+                <img src="rasm9.png" alt="Achchiq lavash" />
+                <h3>Tovuqli katta achchiq lavash</h3>
+                <p>Achchiq panjara qilingan tovuq, pomidor, chiplar, cheddar, achchiq sous va piyoz</p>
+                <a href="#" class="btn2 card-link" data-id="3">35 000 ming</a>
+            </div>
+            <div class="card">
+                <img src="rasm10.png" alt="Achchiq lavash" />
+                <h3>Tovuqli katta achchiq lavash</h3>
+                <p>Achchiq panjara qilingan tovuq, pomidor, chiplar, cheddar, achchiq sous va piyoz</p>
+                <a href="#" class="btn2 card-link" data-id="3">35 000 ming</a>
+            </div>
+
+            <!-- Yana boshqa kartalar xuddi shu shaklda davom ettiriladi -->
+        </section>
+
+        <!-- SPA Detail View -->
+        <section id="detail-view" class="hidden">
+            <button id="detail-close">✕ Yopish</button>
+            <div id="detail-content">
+                <!-- JS orqali yuklanadi -->
+            </div>
+        </section>
+    </main>
+
+
+    <!-- FOOTER'DAN OLDIN CONTACT BO‘LIMI -->
+    <section id="contact" class="contact-section">
+        <h2>Bog‘lanish</h2>
+        <form class="contact-form">
+            <label for="name">Ismingiz:</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="message">Xabar:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit" class="btn">Yuborish</button>
+        </form>
+    </section>
+
+
+
+
+    <footer>
+        © 2025 EVOS. Barcha huquqlar himoyalangan.
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.querySelector('.nav-links');
+            nav.classList.toggle('active');
+        }
+    </script>
+    <script src="js.js"></script>
+</body>
+
+</html>
